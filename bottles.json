@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Bottle",
+    "color": "Blue",
+    "price": 150,
+    "lifespan": "2 years",
+    "hotOrCold": "Cold"
+  },
+  {
+    "id": 2,
+    "name": "Adidas Bottle",
+    "color": "Black",
+    "price": 250,
+    "lifespan": "5 years",
+    "hotOrCold": "Hot & Cold"
+  },
+  {
+    "id": 3,
+    "name": "Hydro Flask",
+    "color": "Green",
+    "price": 300,
+    "lifespan": "7 years",
+    "hotOrCold": "Hot & Cold"
+  },
+  {
+    "id": 4,
+    "name": "Nalgene Bottle",
+    "color": "Transparent",
+    "price": 180,
+    "lifespan": "3 years",
+    "hotOrCold": "Cold"
+  },
+  {
+    "id": 5,
+    "name": "CamelBak Bottle",
+    "color": "Red",
+    "price": 220,
+    "lifespan": "4 years",
+    "hotOrCold": "Cold"
+  }
+]
